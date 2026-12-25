@@ -1,0 +1,68 @@
+# SYSTEM OVERVIEW
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Introduction
+
+The RTC-Based Adaptive Street Light Automation System is an embedded systems project developed using the LPC2148 ARM7 microcontroller. The system is designed to automate streetlight operation using real-time scheduling and ambient light detection.
+
+The project combines a Real-Time Clock (RTC), Light Dependent Resistor (LDR), Analog-to-Digital Converter (ADC), keypad, LCD and external interrupt to provide automatic streetlight control.
+
+### 2. Objective
+
+The main objective of this project is to develop an automated streetlight control system that operates according to a user-configurable time interval and surrounding light intensity.
+
+The system aims to:
+- Automate streetlight switching based on time and ambient light.
+- Allow users to configure streetlight ON and OFF timings.
+- Display current time and date through an LCD.
+- Provide a keypad-based interface for system configuration.
+- Reduce unnecessary streetlight operation during unsuitable conditions.
+
+### 3. System Description
+
+The LPC2148 microcontroller acts as the central processing unit of the system.
+
+The RTC maintains the current time, date and weekday. The user can configure the RTC settings and streetlight operating timings through a 4×4 matrix keypad.
+
+An LCD provides information about the current time, date and available menu options. An external interrupt (EINT0) is used to activate the settings menu.
+
+The LDR sensor detects surrounding light intensity. Its analog output is read through the LPC2148 ADC. The controller compares the measured light level with a predefined threshold and controls the LED accordingly.
+
+The streetlight operates only within the configured time interval. Outside this interval, the LED remains OFF.
+
+### 4. Major Components
+
+- LPC2148 ARM7 Microcontroller
+- Real-Time Clock (RTC)
+- Light Dependent Resistor (LDR)
+- Analog-to-Digital Converter (ADC)
+- 4×4 Matrix Keypad
+- 16×2 LCD
+- LED
+- External Interrupt (EINT0)
+- Resistors and connecting wires
+
+### 5. Operating Features
+
+- Continuous RTC time and date monitoring.
+- User-configurable time and date settings.
+- Configurable streetlight ON and OFF timings.
+- Automatic ambient light detection.
+- Automatic LED control.
+- Keypad-based menu operation.
+- External interrupt-based menu activation.
+- Support for operating intervals that cross midnight.
+
+### 6. Applications
+
+- Automatic streetlight systems.
+- College and campus lighting.
+- Residential outdoor lighting.
+- Parking area illumination.
+- Automated lighting systems.
+
+### 7. Conclusion
+
+The RTC-Based Adaptive Street Light Automation System demonstrates the integration of microcontroller peripherals, real-time scheduling, analog sensor interfacing and user input devices.
+
+The project provides an automated approach to streetlight control by combining configured operating timings with ambient light detection using the LPC2148 microcontroller.

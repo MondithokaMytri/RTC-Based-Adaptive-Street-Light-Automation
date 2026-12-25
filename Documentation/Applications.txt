@@ -1,0 +1,23 @@
+# PROJECT APPLICATIONS
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Streetlight Automation
+The system can be used to automate streetlights based on predefined operating timings and surrounding light conditions.
+
+### 2. College and Campus Lighting
+It can be used in educational institutions to control outdoor lighting in campus roads, pathways, and parking areas.
+
+### 3. Residential Areas
+The system can be adapted for automatic lighting in residential streets and common outdoor areas.
+
+### 4. Parking Areas
+It can be used to automate lighting in parking spaces according to operating schedules and ambient light conditions.
+
+### 5. Industrial Premises
+The concept can be extended to outdoor lighting systems in industrial facilities and workplaces.
+
+### 6. Energy-Conscious Lighting
+By switching the LED OFF when sufficient natural light is available or outside the configured operating interval, the system demonstrates a way to avoid unnecessary lighting operation.
+
+### Conclusion
+The project demonstrates an embedded solution that can be adapted for different outdoor lighting applications using RTC scheduling and ambient light sensing.

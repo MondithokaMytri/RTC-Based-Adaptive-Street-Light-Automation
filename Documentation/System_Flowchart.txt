@@ -1,0 +1,43 @@
+# SYSTEM FLOWCHART
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Start
+The system starts when the LPC2148 development board is powered ON.
+
+### 2. Peripheral Initialization
+The controller initializes the RTC, LCD, ADC, keypad, and external interrupt.
+
+### 3. Read RTC Information
+The controller reads the current time, date, and weekday from the RTC.
+
+### 4. Display Information
+The LCD displays the current RTC information during normal operation.
+
+### 5. Check Menu Activation
+The controller checks whether the EINT0 external interrupt has been activated.
+
+- If activated, the settings menu is displayed.
+- The user selects an option using the 4×4 keypad.
+- The selected setting is configured.
+- After configuration, the system returns to normal operation.
+
+### 6. Check Operating Time
+The controller compares the current RTC time with the configured streetlight ON and OFF times.
+
+- If the current time is outside the configured interval, the LED remains OFF.
+- If the current time is within the configured interval, the controller proceeds to light detection.
+
+### 7. Read Ambient Light
+The LDR sensor detects the surrounding light intensity. The ADC converts its analog signal into a digital value.
+
+### 8. Check Light Intensity
+The controller compares the measured light level with the predefined threshold.
+
+- If the surroundings are dark, the LED turns ON.
+- If sufficient ambient light is detected, the LED turns OFF.
+
+### 9. Repeat Operation
+The controller continuously repeats the RTC time check, operating-time verification, and ambient light detection.
+
+### Conclusion
+The flowchart represents the continuous operation of the RTC-based adaptive streetlight system, including user configuration, time-based control, and ambient light detection.

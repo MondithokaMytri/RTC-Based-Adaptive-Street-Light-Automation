@@ -1,0 +1,39 @@
+# MODULE DESCRIPTION
+
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+The project is divided into independent software modules. Each module performs a specific function and works together to achieve automatic streetlight control.
+
+### 1. Main Module
+The main module controls the overall application. It initializes the peripherals and manages the continuous operation of the system.
+
+### 2. RTC Module
+The RTC module handles real-time clock operations. It maintains and provides the current time, date, and weekday.
+
+### 3. LCD Module
+The LCD module controls the 16×2 LCD display. It displays the current RTC information, menu options, and configuration messages.
+
+### 4. Keypad Module
+The keypad module interfaces with the 4×4 matrix keypad. It scans the keys and provides user input for menu selection and configuration.
+
+### 5. ADC Module
+The ADC module reads analog signals from the LDR sensor using the LPC2148's built-in Analog-to-Digital Converter.
+
+### 6. LDR Module
+The LDR module processes the sensor reading and controls the LED according to ambient light conditions and the configured operating time.
+
+### 7. Menu Module
+The menu module provides options for setting the RTC time, date, streetlight ON time, and OFF time.
+
+### 8. External Interrupt Module
+The external interrupt module handles EINT0. It allows the user to activate the settings menu using an external button.
+
+### 9. Delay Module
+The delay module provides software delay functions required by the LCD and other operations.
+
+### 10. Common Definitions
+The common header files contain shared data types and macro definitions used across the project modules.
+
+## Conclusion
+
+The modular software structure improves code organization, readability, and maintenance. Each module performs its assigned task while contributing to the overall streetlight automation system.

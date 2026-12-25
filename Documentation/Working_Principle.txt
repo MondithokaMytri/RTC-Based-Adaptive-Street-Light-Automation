@@ -1,0 +1,39 @@
+# WORKING PRINCIPLE
+
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. System Initialization
+The LPC2148 microcontroller initializes the required peripherals, including the LCD, ADC, RTC, keypad, and external interrupt.
+
+### 2. RTC Operation
+The Real-Time Clock maintains the current time, date, and weekday. The LCD continuously displays the RTC information during normal operation.
+
+### 3. Menu Activation
+An external interrupt (EINT0) is used to activate the settings menu. When the interrupt is triggered, the LCD displays the available menu options.
+
+### 4. User Configuration
+The user operates the 4×4 matrix keypad to select and configure:
+- Time settings
+- Date settings
+- Streetlight ON time
+- Streetlight OFF time
+
+The configured values are used by the system during automatic operation.
+
+### 5. Time-Based Control
+The controller compares the current RTC time with the configured streetlight ON and OFF timings.
+
+The system supports time intervals that cross midnight.
+
+### 6. Ambient Light Detection
+During the permitted operating interval, the LDR sensor detects the surrounding light intensity. The analog sensor output is read through the LPC2148's built-in ADC.
+
+### 7. Automatic LED Control
+The measured light level is compared with the predefined threshold.
+
+- When the surroundings are dark, the LED turns ON.
+- When sufficient ambient light is detected, the LED turns OFF.
+- Outside the configured time interval, the LED remains OFF.
+
+### 8. Continuous Operation
+The controller continuously repeats the RTC time check, time-window verification, and ambient light detection to provide automatic streetlight operation.

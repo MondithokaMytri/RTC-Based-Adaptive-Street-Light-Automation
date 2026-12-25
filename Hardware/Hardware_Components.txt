@@ -1,0 +1,32 @@
+# HARDWARE COMPONENTS
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. LPC2148 ARM7 Microcontroller
+The LPC2148 is the main controller of the project. It coordinates the RTC, LCD, keypad, ADC, external interrupt, and LED operations.
+
+### 2. Real-Time Clock (RTC)
+The RTC maintains the current time, date, and weekday. It is used to determine whether the streetlight is within its configured operating interval.
+
+### 3. Light Dependent Resistor (LDR)
+The LDR senses the surrounding light intensity. Its resistance changes according to the amount of light falling on it.
+
+### 4. Analog-to-Digital Converter (ADC)
+The LPC2148's built-in ADC converts the analog output from the LDR circuit into digital values that can be processed by the microcontroller.
+
+### 5. 4×4 Matrix Keypad
+The keypad provides user input. It is used to select menu options and configure the RTC time, date, streetlight ON time, and streetlight OFF time.
+
+### 6. 16×2 LCD
+The LCD displays the current time, date, menu options, and configuration information.
+
+### 7. LED
+The LED represents the streetlight. Its operation is controlled according to the configured time interval and the detected ambient light intensity.
+
+### 8. External Interrupt (EINT0)
+The external interrupt provides a way to activate the settings menu using an external button.
+
+### 9. Resistors and Connecting Wires
+Resistors and connecting wires are used for sensor interfacing and hardware connections between the components.
+
+### Conclusion
+These hardware components work together with the LPC2148 microcontroller to implement RTC-based scheduling and ambient-light-dependent streetlight control.

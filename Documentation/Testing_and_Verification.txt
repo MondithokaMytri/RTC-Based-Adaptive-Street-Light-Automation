@@ -1,0 +1,51 @@
+# TESTING AND VERIFICATION
+
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Introduction
+
+The project was tested on the LPC2148 development board to verify the operation of the RTC, keypad, LCD, LDR sensor, ADC, external interrupt, and LED control.
+
+### 2. Module Testing
+
+**RTC Testing**
+- Verified the display of current time and date.
+- Checked time and date configuration through the keypad.
+
+**LCD Testing**
+- Verified LCD initialization and display operation.
+- Checked the display of RTC information and menu options.
+
+**Keypad Testing**
+- Verified key detection and menu selection.
+- Checked user input during time, date, and streetlight timing configuration.
+
+**External Interrupt Testing**
+- Verified menu activation using EINT0.
+
+**ADC and LDR Testing**
+- Verified analog sensor reading through the ADC.
+- Checked the response to changes in ambient light intensity.
+
+### 3. System-Level Testing
+
+The complete system was tested under the following operating conditions:
+
+| Test Condition | Expected Operation |
+|---|---|
+| Within configured time interval and dark surroundings | LED ON |
+| Within configured time interval and bright surroundings | LED OFF |
+| Outside configured time interval | LED OFF |
+| EINT0 activated | Settings menu displayed |
+| User selects time or date settings | Corresponding settings operation |
+| User selects light ON/OFF settings | Corresponding timing configuration |
+
+### 4. Verification
+
+The individual modules and overall system operation were checked on the LPC2148 development board.
+
+The RTC display, keypad-based configuration, external interrupt menu activation, and automatic LED control were verified during hardware testing.
+
+### 5. Conclusion
+
+Hardware testing confirmed the operation of the implemented RTC-based adaptive streetlight automation system. The system combines time scheduling and ambient light detection to control the LED automatically.

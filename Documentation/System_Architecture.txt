@@ -1,0 +1,47 @@
+# SYSTEM ARCHITECTURE
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Overview
+The system architecture describes the interaction between the LPC2148 microcontroller and the different input and output modules used in the project.
+
+The LPC2148 acts as the central controller and coordinates the complete streetlight automation process.
+
+### 2. Input Modules
+
+**RTC:** Provides the current time, date, and weekday to the controller.
+
+**4×4 Matrix Keypad:** Allows the user to select menu options and configure time, date, streetlight ON time, and OFF time.
+
+**LDR Sensor:** Detects the surrounding light intensity and provides an analog signal.
+
+**EINT0:** Provides an external interrupt input to activate the settings menu.
+
+### 3. Processing Unit
+
+**LPC2148 ARM7 Microcontroller:**
+- Initializes and manages the required peripherals.
+- Reads RTC information.
+- Processes keypad input.
+- Reads the LDR signal through the built-in ADC.
+- Compares the current time with the configured operating interval.
+- Controls the LED based on time and ambient light conditions.
+
+### 4. Output Modules
+
+**16×2 LCD:** Displays RTC information, menu options, and configuration messages.
+
+**LED:** Represents the streetlight and is controlled according to the configured time interval and ambient light conditions.
+
+### 5. Overall System Flow
+1. The LPC2148 initializes the required peripherals.
+2. The RTC provides the current time and date.
+3. The LCD displays the RTC information.
+4. The user can activate the settings menu using EINT0.
+5. The keypad is used to configure the required settings.
+6. The controller checks the configured streetlight operating interval.
+7. The LDR signal is read through the ADC.
+8. The controller processes the time and light-level conditions.
+9. The LED is switched ON or OFF according to the control conditions.
+
+### 6. Conclusion
+The architecture combines real-time clock functionality, keypad-based configuration, ambient light sensing, and automatic LED control. The LPC2148 coordinates these modules to achieve RTC-based adaptive streetlight automation.

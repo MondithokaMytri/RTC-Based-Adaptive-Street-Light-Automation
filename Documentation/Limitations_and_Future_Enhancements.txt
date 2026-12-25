@@ -1,0 +1,22 @@
+# LIMITATIONS AND FUTURE ENHANCEMENTS
+## RTC-Based Adaptive Street Light Automation Using LPC2148
+
+### 1. Limitations
+
+1. **Local Control:** The system operates as a standalone unit and does not provide remote monitoring or control.
+2. **Sensor Dependency:** The LED control depends on the LDR sensor readings, which may be affected by sensor placement and surrounding light conditions.
+3. **Fixed Configuration:** The streetlight ON and OFF timings must be configured by the user through the keypad.
+4. **Hardware Dependency:** The system depends on the proper operation of the RTC, LDR, keypad, LCD, and LPC2148 controller.
+5. **Single-Point Monitoring:** The implementation monitors the light conditions at the location where the LDR is installed.
+
+### 2. Future Enhancements
+
+1. **Wireless Monitoring:** Add Wi-Fi or GSM connectivity for remote monitoring and control.
+2. **Multiple Streetlight Control:** Extend the system to manage multiple streetlights.
+3. **Energy Monitoring:** Integrate energy measurement to monitor electricity consumption.
+4. **Fault Detection:** Add fault detection to identify LED or sensor failures.
+5. **Advanced Scheduling:** Introduce automatic scheduling based on seasonal changes and sunrise/sunset timings.
+6. **IoT Dashboard:** Develop a dashboard to display streetlight status and sensor information.
+
+### 3. Conclusion
+The current system demonstrates automatic streetlight control using RTC scheduling and ambient light detection. The proposed enhancements can improve scalability, monitoring capabilities, and energy management in future versions.
